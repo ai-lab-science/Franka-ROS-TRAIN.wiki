@@ -60,7 +60,7 @@ sudo apt remove "*libfranka*"
     ```
     rosdep install --from-paths src --ignore-src --rosdistro melodic -y --skip-keys libfranka
     ```
-   5.  and build the packages:
+   5.  and build the packages (if you can not build the current version, then try to use an older one):
     ```
     catkin_make -DCMAKE_BUILD_TYPE=Release -DFranka_DIR:PATH=/path/to/libfranka/build
     source devel/setup.sh
