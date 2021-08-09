@@ -71,7 +71,7 @@ sudo apt remove "*libfranka*"
     ```
     sudo apt-get install build-essential bc curl ca-certificates fakeroot gnupg2 libssl-dev lsb-release libelf-dev bison flex
     ```
-2. Find out currently used kernel version:
+2. Find out currently used kernel version and check [here](https://mirrors.edge.kernel.org/pub/linux/kernel/projects/rt/) if it is real time enabled:
     ```
     uname -r
     ```
