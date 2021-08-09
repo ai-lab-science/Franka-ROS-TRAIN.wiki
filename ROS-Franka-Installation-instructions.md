@@ -69,7 +69,7 @@ sudo apt remove "*libfranka*"
 
 1. Install necessary dependencies:
     ```
-    apt-get install build-essential bc curl ca-certificates fakeroot gnupg2 libssl-dev lsb-release libelf-dev bison flex
+    sudo apt-get install build-essential bc curl ca-certificates fakeroot gnupg2 libssl-dev lsb-release libelf-dev bison flex
     ```
 2. Find out currently used kernel version:
     ```
